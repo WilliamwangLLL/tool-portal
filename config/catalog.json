@@ -40,7 +40,10 @@
       "kecheng",
       "jiaotang",
       "more-page",
-      "lishi"
+      "lishi",
+      "quake-globe-codex",
+      "quake-globe-claude",
+      "quake-globe-antigravity"
     ],
     "owner": [
       "huacai-dashboard",
@@ -303,6 +306,18 @@
       "title": "🧪 作品与实验",
       "page": "more",
       "members": [
+        {
+          "kind": "items",
+          "id": "quake-globe-claude"
+        },
+        {
+          "kind": "items",
+          "id": "quake-globe-codex"
+        },
+        {
+          "kind": "items",
+          "id": "quake-globe-antigravity"
+        },
         {
           "kind": "items",
           "id": "manhattan-atlas"
@@ -1270,6 +1285,54 @@
             "www.haoyunlai.fun"
           ],
           "exact": "/lishi"
+        }
+      ]
+    },
+    {
+      "id": "quake-globe-codex",
+      "title": "实时地震地球 · Codex 版",
+      "group": "作品与实验",
+      "target": "/my/quake-globe/codex/",
+      "note": "同一份任务书交给三家 AI 编程工具各做一遍；这是 Codex 交出的版本（三家实测 96 分）。",
+      "routes": [
+        {
+          "hosts": [
+            "haoyunlai.fun",
+            "www.haoyunlai.fun"
+          ],
+          "prefix": "/my/quake-globe/codex/"
+        }
+      ]
+    },
+    {
+      "id": "quake-globe-claude",
+      "title": "实时地震地球 · Claude Code 版",
+      "group": "作品与实验",
+      "target": "/my/quake-globe/claude-code/",
+      "note": "同一份任务书交给三家 AI 编程工具各做一遍；这是 Claude Code 交出的版本（三家实测 99 分）。",
+      "routes": [
+        {
+          "hosts": [
+            "haoyunlai.fun",
+            "www.haoyunlai.fun"
+          ],
+          "prefix": "/my/quake-globe/claude-code/"
+        }
+      ]
+    },
+    {
+      "id": "quake-globe-antigravity",
+      "title": "实时地震地球 · Antigravity 版",
+      "group": "作品与实验",
+      "target": "/my/quake-globe/antigravity/",
+      "note": "同一份任务书交给三家 AI 编程工具各做一遍；这是 Google Antigravity 交出的版本（三家实测 89 分）。",
+      "routes": [
+        {
+          "hosts": [
+            "haoyunlai.fun",
+            "www.haoyunlai.fun"
+          ],
+          "prefix": "/my/quake-globe/antigravity/"
         }
       ]
     }
