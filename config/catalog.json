@@ -43,7 +43,9 @@
       "lishi",
       "quake-globe-codex",
       "quake-globe-claude",
-      "quake-globe-antigravity"
+      "quake-globe-antigravity",
+      "rift-rider",
+      "kuangdeng"
     ],
     "owner": [
       "huacai-dashboard",
@@ -306,6 +308,14 @@
       "title": "🧪 作品与实验",
       "page": "more",
       "members": [
+        {
+          "kind": "items",
+          "id": "rift-rider"
+        },
+        {
+          "kind": "items",
+          "id": "kuangdeng"
+        },
         {
           "kind": "items",
           "id": "quake-globe-claude"
@@ -1333,6 +1343,38 @@
             "www.haoyunlai.fun"
           ],
           "prefix": "/my/quake-globe/antigravity/"
+        }
+      ]
+    },
+    {
+      "id": "rift-rider",
+      "title": "裂隙飞行 · 手机 3D 游戏",
+      "group": "作品与实验",
+      "target": "/my/rift-rider/",
+      "note": "Gemini 4 按任务书从零做的手机竖屏 3D 飞行游戏：三个区域加三阶段 Boss。",
+      "routes": [
+        {
+          "hosts": [
+            "haoyunlai.fun",
+            "www.haoyunlai.fun"
+          ],
+          "prefix": "/my/rift-rider/"
+        }
+      ]
+    },
+    {
+      "id": "kuangdeng",
+      "title": "矿灯小铁 · 红白机风格跳跃",
+      "group": "作品与实验",
+      "target": "/my/kuangdeng/",
+      "note": "Gemini 4 按任务书从零做的原创 8-bit 横版跳跃：8 关、两次 Boss，手机横屏玩。",
+      "routes": [
+        {
+          "hosts": [
+            "haoyunlai.fun",
+            "www.haoyunlai.fun"
+          ],
+          "prefix": "/my/kuangdeng/"
         }
       ]
     }
