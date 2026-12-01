@@ -45,7 +45,8 @@
       "quake-globe-claude",
       "quake-globe-antigravity",
       "rift-rider",
-      "kuangdeng"
+      "kuangdeng",
+      "tiny-town"
     ],
     "owner": [
       "huacai-dashboard",
@@ -315,6 +316,10 @@
         {
           "kind": "items",
           "id": "kuangdeng"
+        },
+        {
+          "kind": "items",
+          "id": "tiny-town"
         },
         {
           "kind": "items",
@@ -1375,6 +1380,22 @@
             "www.haoyunlai.fun"
           ],
           "prefix": "/my/kuangdeng/"
+        }
+      ]
+    },
+    {
+      "id": "tiny-town",
+      "title": "小镇一日 · 3D 微缩小镇",
+      "group": "作品与实验",
+      "target": "/my/tiny-town/",
+      "note": "Gemini 4 按任务书从零做的会自己运转的 3D 微缩小镇：420 位居民、交通、经济、昼夜天气。",
+      "routes": [
+        {
+          "hosts": [
+            "haoyunlai.fun",
+            "www.haoyunlai.fun"
+          ],
+          "prefix": "/my/tiny-town/"
         }
       ]
     }
