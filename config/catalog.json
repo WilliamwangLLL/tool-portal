@@ -46,7 +46,8 @@
       "quake-globe-antigravity",
       "rift-rider",
       "kuangdeng",
-      "tiny-town"
+      "tiny-town",
+      "yunqi-ranch"
     ],
     "owner": [
       "huacai-dashboard",
@@ -309,6 +310,10 @@
       "title": "🧪 作品与实验",
       "page": "more",
       "members": [
+        {
+          "kind": "items",
+          "id": "yunqi-ranch"
+        },
         {
           "kind": "items",
           "id": "rift-rider"
@@ -1396,6 +1401,22 @@
             "www.haoyunlai.fun"
           ],
           "prefix": "/my/tiny-town/"
+        }
+      ]
+    },
+    {
+      "id": "yunqi-ranch",
+      "title": "云栖牧场 · 田园经营游戏",
+      "group": "作品与实验",
+      "target": "/my/yunqi-ranch/",
+      "note": "Gemini 4 分 6 个阶段、约 4 小时做出的原创田园经营游戏：种田、养动物、钓鱼挖矿、12 位镇民、四季节日、三年小镇复兴。",
+      "routes": [
+        {
+          "hosts": [
+            "haoyunlai.fun",
+            "www.haoyunlai.fun"
+          ],
+          "prefix": "/my/yunqi-ranch/"
         }
       ]
     }
