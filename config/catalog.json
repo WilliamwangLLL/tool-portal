@@ -47,7 +47,8 @@
       "rift-rider",
       "kuangdeng",
       "tiny-town",
-      "yunqi-ranch"
+      "yunqi-ranch",
+      "yiqi-xiangqi"
     ],
     "owner": [
       "huacai-dashboard",
@@ -310,6 +311,10 @@
       "title": "🧪 作品与实验",
       "page": "more",
       "members": [
+        {
+          "kind": "items",
+          "id": "yiqi-xiangqi"
+        },
         {
           "kind": "items",
           "id": "yunqi-ranch"
@@ -1417,6 +1422,22 @@
             "www.haoyunlai.fun"
           ],
           "prefix": "/my/yunqi-ranch/"
+        }
+      ]
+    },
+    {
+      "id": "yiqi-xiangqi",
+      "title": "弈栖 · 中国象棋 AI",
+      "group": "作品与实验",
+      "target": "/my/yiqi/",
+      "note": "Gemini 4 分 6 个阶段从零自研的中国象棋引擎（C++20 + 自训 NNUE，编译成 WebAssembly 在手机本地运行）与网页对弈程序：6 档难度、提示与复盘、24 关残局、离线可用。",
+      "routes": [
+        {
+          "hosts": [
+            "haoyunlai.fun",
+            "www.haoyunlai.fun"
+          ],
+          "prefix": "/my/yiqi/"
         }
       ]
     }
